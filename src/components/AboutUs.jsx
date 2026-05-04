@@ -13,7 +13,7 @@ function AboutUs() {
     >
       <SectionTitle title={t('about-title')} p={t('about-p')} />
       <div className="container flex flex-col gap-5 lg:flex-row">
-        <img src="./public/img/about.jpg" alt="" className="max-w-full md:max-w-[500px] duration-500 hover:scale-105 md:rounded-3xl" />
+        <img src="/img/about.jpg" alt="" className="max-w-full md:max-w-[500px] duration-500 hover:scale-105 md:rounded-3xl" />
         <p className="text-[20px] text-center text-[#222] duration-500 dark:text-white leading-relaxed">{t('about-p2')}</p>
       </div>
     </motion.div>

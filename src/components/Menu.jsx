@@ -6,12 +6,12 @@ function Menu() {
     const { t } = useTranslation();
 
     const data = [
-        { id: 1, img: "./public/img/menu/menu-item-1.png", title: t("menu-food-title"), price: "20$" },
-        { id: 2, img: "./public/img/menu/menu-item-2.png", title: t("menu-food-title"), price: "10$" },
-        { id: 3, img: "./public/img/menu/menu-item-3.png", title: t("menu-food-title"), price: "30$" },
-        { id: 4, img: "./public/img/menu/menu-item-4.png", title: t("menu-food-title"), price: "15$" },
-        { id: 5, img: "./public/img/menu/menu-item-5.png", title: t("menu-food-title"), price: "22$" },
-        { id: 6, img: "./public/img/menu/menu-item-6.png", title: t("menu-food-title"), price: "35$" },
+        { id: 1, img: "/img/menu/menu-item-1.png", title: t("menu-food-title"), price: "20$" },
+        { id: 2, img: "/img/menu/menu-item-2.png", title: t("menu-food-title"), price: "10$" },
+        { id: 3, img: "/img/menu/menu-item-3.png", title: t("menu-food-title"), price: "30$" },
+        { id: 4, img: "/img/menu/menu-item-4.png", title: t("menu-food-title"), price: "15$" },
+        { id: 5, img: "/img/menu/menu-item-5.png", title: t("menu-food-title"), price: "22$" },
+        { id: 6, img: "/img/menu/menu-item-6.png", title: t("menu-food-title"), price: "35$" },
     ]
 
     return (
