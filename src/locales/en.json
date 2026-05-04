@@ -1,0 +1,33 @@
+{
+  "menu": "Menu",
+  "about": "About Us",
+  "home": "Home",
+  "chefs": "Chefs",
+  "login": "Log In",
+  "hero-h1": "Enjoy Your Healthy Delicious Food",
+  "hero-p": "We are team of talented designers making websites with TailwindCss",
+  "start": "Start",
+  "about-title": "About Us",
+  "about-p": "Learn More About Us",
+  "about-p2": "Our respected restaurant offers the best famous foods with flavors from imagination. We care about the comfort of our customers. Our services are dedicated to meeting your needs. We chose you, so you are the only winner.",
+  "menu-title": "Our Menu",
+  "menu-p": "Check Our Yummy Menu",
+  "menu-food-title": "Food",
+  "chefs-title": "Chefs",
+  "chefs-p": "Meet Our Talented Chefs",
+  "chef-1-name": "John Doe",
+  "chef-2-name": "Jane Smith",
+  "chef-3-name": "Michael Johnson",
+  "chef-role": "Cook",
+  "cliets": "Clients",
+  "projects": "Projects",
+  "Hours Of Support": "Hours Of Support",
+  "Workers": "Workers",
+  "footer": {
+    "description": "Delicious food, delivered with love. Follow us on social media for updates and offers.",
+    "contact": "Contact Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+* {
+    scroll-behavior: smooth;
+}
+.container {
+    @apply px-12 md:px-0 mx-auto
+}
+
+:root{
+    --bg: #ffffff;
+    --muted: #6b7280;
+    --card: #f8fafc;
+}
+
+:where([data-theme=dark]){
+    --bg: #060606;
+    --muted: #9ca3af;
+    --card: #0b0b0b;
+}
+
+body{
+    font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background-color: var(--bg);
+    color: var(--muted);
+}
+
+/* Stats */
+/* Footer tweaks */
+.footer a{ transition: color .18s ease, transform .18s ease }
+.hero img{ will-change: transform }
+.btn-primary{ @apply bg-red-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-red-600 }
+.glass{ background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); backdrop-filter: blur(6px); }
+.stats::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+/* Stats */
